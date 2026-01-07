@@ -22,8 +22,8 @@ Examples:
 """
     )
     
-    parser.add_argument("--input", "-i", type=str, required=True, help="Input text file")
-    parser.add_argument("--schema", "-s", type=str, default="", help="Schema file (CSV)")
+    parser.add_argument("--input", "-i", type=str, default='datasets/wiki-nre.txt', help="Input text file")
+    parser.add_argument("--schema", "-s", type=str, default='schemas/wiki-nre_schema.csv', help="Schema file (CSV)")
     parser.add_argument("--output-dir", "-o", type=str, default="outputs", help="Output directory")
     parser.add_argument("--limit", "-n", type=int, default=None, help="Process limit")
     parser.add_argument("--exp-name", type=str, default="", help="Experiment name")
